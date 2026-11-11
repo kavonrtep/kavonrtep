@@ -112,12 +112,12 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-11-11 · 🐛 Closed issue [#7](https://github.com/kavonrtep/CARP/issues/7) in [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
 - 2026-11-11 · 🐛 Closed issue [#13](https://github.com/kavonrtep/TideCluster/issues/13) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-11-11 · 🔀 Merged PR [#14](https://github.com/kavonrtep/TideCluster/pull/14) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-11-11 · 🔀 Opened PR [#14](https://github.com/kavonrtep/TideCluster/pull/14) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-11-10 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-11-10 · ⬆️ Pushed to [w3lamc/w3lamc.github.io](https://github.com/w3lamc/w3lamc.github.io)
 - 2026-11-10 · 🐛 Opened issue [#7](https://github.com/kavonrtep/CARP/issues/7) in [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
 - 2026-11-08 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
-- 2026-11-06 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
-- 2026-11-05 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 <!--END_SECTION:activity-->
