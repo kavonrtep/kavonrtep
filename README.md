@@ -112,6 +112,7 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-11-25 · 🐛 Closed issue [#8](https://github.com/kavonrtep/CARP/issues/8) in [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
 - 2026-11-22 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-11-20 · ⬆️ Pushed to [kavonrtep/dottir](https://github.com/kavonrtep/dottir)
 - 2026-11-19 · 🐛 Closed issue [#2](https://github.com/kavonrtep/dottir/issues/2) in [kavonrtep/dottir](https://github.com/kavonrtep/dottir)
@@ -119,5 +120,4 @@ Containerised Snakemake workflows used in the lab.
 - 2026-11-13 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-11-12 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-11-11 · 🐛 Closed issue [#7](https://github.com/kavonrtep/CARP/issues/7) in [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
-- 2026-11-11 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 <!--END_SECTION:activity-->
