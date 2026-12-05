@@ -112,12 +112,12 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-12-05 · 🔀 Merged PR [#16](https://github.com/kavonrtep/TideCluster/pull/16) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-05 · 🔀 Opened PR [#16](https://github.com/kavonrtep/TideCluster/pull/16) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-05 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-05 · 🔀 Merged PR [#15](https://github.com/kavonrtep/TideCluster/pull/15) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-05 · 🔀 Opened PR [#15](https://github.com/kavonrtep/TideCluster/pull/15) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-12-03 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-11-28 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-11-28 · ⬆️ Pushed to [kavonrtep/games](https://github.com/kavonrtep/games)
-- 2026-11-25 · 🐛 Closed issue [#8](https://github.com/kavonrtep/CARP/issues/8) in [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
-- 2026-11-25 · ⬆️ Pushed to [kavonrtep/CARP](https://github.com/kavonrtep/CARP)
-- 2026-11-22 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
-- 2026-11-20 · ⬆️ Pushed to [kavonrtep/dottir](https://github.com/kavonrtep/dottir)
-- 2026-11-19 · 🐛 Closed issue [#2](https://github.com/kavonrtep/dottir/issues/2) in [kavonrtep/dottir](https://github.com/kavonrtep/dottir)
 <!--END_SECTION:activity-->
