@@ -112,12 +112,12 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-12-08 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-08 · 🔀 Merged PR [#18](https://github.com/kavonrtep/TideCluster/pull/18) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
+- 2026-12-08 · 🔀 Opened PR [#18](https://github.com/kavonrtep/TideCluster/pull/18) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-12-07 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-12-07 · 🔀 Merged PR [#17](https://github.com/kavonrtep/TideCluster/pull/17) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-12-07 · 🔀 Opened PR [#17](https://github.com/kavonrtep/TideCluster/pull/17) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 - 2026-12-06 · ⬆️ Pushed to [kavonrtep/bioinformatics](https://github.com/kavonrtep/bioinformatics)
 - 2026-12-05 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
-- 2026-12-05 · 🔀 Merged PR [#16](https://github.com/kavonrtep/TideCluster/pull/16) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
-- 2026-12-05 · 🔀 Opened PR [#16](https://github.com/kavonrtep/TideCluster/pull/16) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
-- 2026-12-05 · 🔀 Merged PR [#15](https://github.com/kavonrtep/TideCluster/pull/15) in [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 <!--END_SECTION:activity-->
