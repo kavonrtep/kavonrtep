@@ -112,6 +112,7 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-12-18 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-17 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-16 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-15 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
@@ -119,5 +120,4 @@ Containerised Snakemake workflows used in the lab.
 - 2026-12-13 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-12 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-09 · ⬆️ Pushed to [kavonrtep/hermit](https://github.com/kavonrtep/hermit)
-- 2026-12-08 · ⬆️ Pushed to [kavonrtep/TideCluster](https://github.com/kavonrtep/TideCluster)
 <!--END_SECTION:activity-->
