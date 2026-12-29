@@ -112,6 +112,7 @@ Containerised Snakemake workflows used in the lab.
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- 2026-12-29 · 🏷️ Released [v0.1.0](https://github.com/kavonrtep/bugs/releases/tag/v0.1.0) of [kavonrtep/bugs](https://github.com/kavonrtep/bugs)
 - 2026-12-27 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-25 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-21 · 🐛 Closed issue [#1](https://github.com/kavonrtep/ont_genome_assembly_pipeline/issues/1) in [kavonrtep/ont_genome_assembly_pipeline](https://github.com/kavonrtep/ont_genome_assembly_pipeline)
@@ -119,5 +120,4 @@ Containerised Snakemake workflows used in the lab.
 - 2026-12-19 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-18 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 - 2026-12-17 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
-- 2026-12-16 · ⬆️ Pushed to [kavonrtep/r_for_biologists](https://github.com/kavonrtep/r_for_biologists)
 <!--END_SECTION:activity-->
